@@ -1,22 +1,22 @@
 class Tku < Formula
   desc "Token Usage CLI for Claude Code, Codex and others"
   homepage "https://github.com/franzos/tku"
-  version "0.1.28"
+  version "0.1.29"
   license "GPL-3.0-only"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/franzos/tku/releases/download/v#{version}/tku-aarch64-apple-darwin.tar.gz"
-      sha256 "ff2b3135156da203012b7617b84ecdf0d8dce0445ed14c691e0d718ac65fe60f"
+      sha256 "4e0e15fae9ef2cb2cfa019b97dac358be88f6c40660484a7d6e1d3ddac7ef174"
     else
       url "https://github.com/franzos/tku/releases/download/v#{version}/tku-x86_64-apple-darwin.tar.gz"
-      sha256 "ea4c7926e16ebc485666a58e94132df2c1ed111968b98be42f4debae7919f8af"
+      sha256 "cc3d4ccf44fd27d65c3e564d2aff6f739c2d0fce5b99fe9233a668c75e55f26d"
     end
   end
 
   on_linux do
     url "https://github.com/franzos/tku/releases/download/v#{version}/tku-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "d835d5cb71dcf7b67f399789e1966eec98b4610f73ef9232adf2379ec89ac117"
+    sha256 "71aa176f978ddf99a5be5a3052ebd4fa26da199285bf8d3c204464964adfde28"
   end
 
   def install
