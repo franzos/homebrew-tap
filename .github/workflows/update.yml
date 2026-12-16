@@ -16,6 +16,8 @@ jobs:
 
       - name: Run update script
         run: bash scripts/update-formulas.sh
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Commit and push
         run: |

@@ -8,7 +8,8 @@ changed=0
 
 get_latest_version() {
     local repo="$1"
-    curl -sf "https://api.github.com/repos/${repo}/releases/latest" \
+    curl -sf ${GITHUB_TOKEN:+-H "Authorization: Bearer ${GITHUB_TOKEN}"} \
+        "https://api.github.com/repos/${repo}/releases/latest" \
         | grep -oP '"tag_name":\s*"v?\K[^"]+'
 }
 
