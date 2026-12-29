@@ -1,22 +1,22 @@
 class Jota < Formula
   desc "Monero-inspired wallet for IOTA Rebased"
   homepage "https://github.com/franzos/jota"
-  version "0.2.7"
+  version "0.2.9"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/franzos/jota/releases/download/v#{version}/jota-aarch64-apple-darwin.tar.gz"
-      sha256 "f20c358cbb3075d83226a29540990a03ab22db3be32ad72455843d6a68a52af1"
+      sha256 "06d02f2a4fe590cd30dcd50cbb5b9d3231d8538822916df54d3a4fb8f1e102d3"
     else
       url "https://github.com/franzos/jota/releases/download/v#{version}/jota-x86_64-apple-darwin.tar.gz"
-      sha256 "a3ba58b362687d43eccc46462a5921371f89b077725c2dab38426335c9a13ebe"
+      sha256 "07b12a9173eac7084dcaa21b9ee29948e49df75e7e6f280ffedfa38eea3f47c2"
     end
   end
 
   on_linux do
     url "https://github.com/franzos/jota/releases/download/v#{version}/jota-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "e8aa1abe7a2ea05e57f0555d03a8baf457223b72aa743e9d7572c09638e380d3"
+    sha256 "7ab66543b2295bfd1966c11eb2d37b13fe1aab5f5d7b1710381974e9f3732721"
   end
 
   def install
