@@ -1,12 +1,12 @@
 cask "jota-gui" do
-  version "0.2.9"
+  version "0.2.10"
 
   if Hardware::CPU.arm?
     url "https://github.com/franzos/jota/releases/download/v#{version}/jota-gui-aarch64-apple-darwin.dmg"
-    sha256 "ff33cf677c5105f3591d3fc320846fe164e370a9cb8386ca9886d53b25f86d0a"
+    sha256 "a1df74a9d75f50bd32a4675aeadfbb028a26da48b966eaad3036b442e2ccbe1e"
   else
     url "https://github.com/franzos/jota/releases/download/v#{version}/jota-gui-x86_64-apple-darwin.dmg"
-    sha256 "2bc343f53323694093314ba6e2f00c7eb27591c7afad437de2d3d31491fbaad2"
+    sha256 "46e9950430f0c5562a328ab98e71445643827257e630b9cff42f546aca48fd34"
   end
 
   name "Jota"
